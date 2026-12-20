@@ -7,7 +7,7 @@ contributions:
   - "Developed a quadcopter for the Korean Robotic Aircraft Competition."
   - "Designed an automated pizza-carrying and delivery mechanism."
   - "Advanced through the first competition round and secured development funding."
-media: /images/500x300.png
+media: /images/pizza_delivery_drone.png
 media_alt: "Placeholder for the Pizza Delivery Drone project media"
 collection: portfolio
 ---
