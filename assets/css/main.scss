@@ -38,7 +38,7 @@
 ;
 .page__footer {
   position: static !important;
-  margin-top: 2em;
+  margin-top: 1em;
   padding-bottom: 1em;
 }
 // .masthead {
@@ -49,5 +49,5 @@
   display: none !important;
 }
 .author__urls .cv-link i {
-  margin-right: 1em;
+  margin-right: 0.35em !important;
 }
