@@ -1,5 +1,6 @@
 ---
 title: "Pizza Delivery Drone"
+order: 9
 excerpt: "A quadcopter with an automated mechanism for carrying and delivering pizza."
 description: "A quadcopter with an automated mechanism for carrying and delivering pizza."
 contributions:

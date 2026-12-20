@@ -1,5 +1,6 @@
 ---
 title: "Lunabotics Excavation System"
+order: 2
 excerpt: "Mechanical design leadership and rapid parametric iteration for a lunar excavation robot."
 description: "Mechanical design leadership and rapid parametric iteration for a lunar excavation robot."
 contributions:

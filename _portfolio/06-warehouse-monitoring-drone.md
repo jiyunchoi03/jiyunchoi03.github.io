@@ -1,5 +1,6 @@
 ---
 title: "Warehouse Monitoring Drone"
+order: 8
 excerpt: "A continuously operating drone concept with an automated hot-swappable battery station."
 description: "A continuously operating drone concept with an automated hot-swappable battery station."
 contributions:

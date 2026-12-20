@@ -1,5 +1,6 @@
 ---
 title: "PET Filament Pultruder"
+order: 6
 excerpt: "A recycling system that converts discarded PET bottles into 3D-printing filament."
 description: "A recycling system that converts discarded PET bottles into 3D-printing filament."
 contributions:

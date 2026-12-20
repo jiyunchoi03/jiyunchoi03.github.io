@@ -1,5 +1,6 @@
 ---
 title: "Exoskeleton Hand"
+order: 4
 excerpt: "A capstone exoskeleton hand designed from kinematic analysis of human finger joints."
 description: "A capstone exoskeleton hand designed from kinematic analysis of human finger joints."
 contributions:

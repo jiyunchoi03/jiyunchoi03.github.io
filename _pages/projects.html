@@ -1,6 +1,6 @@
 ---
 layout: archive
-title: "Projects"
+title: "Portfolio"
 permalink: /
 author_profile: true
 redirect_from:
@@ -11,7 +11,8 @@ redirect_from:
 {% include base_path %}
 
 <div class="projects-list">
-  {% for post in site.portfolio %}
+  {% assign ordered_projects = site.portfolio | sort: "order" %}
+  {% for post in ordered_projects %}
     {% include project-card.html %}
   {% endfor %}
 </div>

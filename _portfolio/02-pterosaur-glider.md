@@ -1,5 +1,6 @@
 ---
-title: "Pterosaur-Inspired Glider"
+title: "Pterosaur-Inspired Walking Glider"
+order: 1
 excerpt: "Trajectory optimization and a passive landing mechanism for a pterosaur-inspired aerial robot."
 description: "Trajectory optimization and a passive landing mechanism for a pterosaur-inspired aerial robot."
 contributions:
@@ -7,7 +8,7 @@ contributions:
   - "Formulated a MATLAB trajectory optimization that minimizes kinetic energy at touchdown."
   - "Designed a compact one-degree-of-freedom leg with a passive rolling-contact-joint knee."
 media: /images/500x300.png
-media_alt: "Placeholder for the Pterosaur-Inspired Glider project media"
+media_alt: "Placeholder for the Pterosaur-Inspired Walking Glider project media"
 collection: portfolio
 ---
 

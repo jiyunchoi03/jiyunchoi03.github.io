@@ -1,5 +1,6 @@
 ---
 title: "Flying Bipedal Robot"
+order: 3
 excerpt: "A multimodal robot that flies, perches, and walks on surfaces from level ground to vertical walls."
 description: "A multimodal robot that flies, perches, and walks on surfaces from level ground to vertical walls."
 contributions:
