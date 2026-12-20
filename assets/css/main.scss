@@ -41,3 +41,10 @@
   margin-top: 2em;
   padding-bottom: 1em;
 }
+// .masthead {
+//   display: none !important;
+// }
+.greedy-nav .visible-links,
+.greedy-nav button {
+  display: none !important;
+}
