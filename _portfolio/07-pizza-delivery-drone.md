@@ -1,6 +1,13 @@
 ---
 title: "Pizza Delivery Drone"
 excerpt: "A quadcopter with an automated mechanism for carrying and delivering pizza."
+description: "A quadcopter with an automated mechanism for carrying and delivering pizza."
+contributions:
+  - "Developed a quadcopter for the Korean Robotic Aircraft Competition."
+  - "Designed an automated pizza-carrying and delivery mechanism."
+  - "Advanced through the first competition round and secured development funding."
+media: /images/500x300.png
+media_alt: "Placeholder for the Pizza Delivery Drone project media"
 collection: portfolio
 ---
 

@@ -1,6 +1,14 @@
 ---
 title: "Flying Bipedal Robot"
 excerpt: "A multimodal robot that flies, perches, and walks on surfaces from level ground to vertical walls."
+description: "A multimodal robot that flies, perches, and walks on surfaces from level ground to vertical walls."
+contributions:
+  - "Designed and developed the hybrid bipedal-quadcopter robot."
+  - "Optimized leg geometry to increase workspace area by 24% within actuator torque limits."
+  - "Reduced torque requirements by 71% with a three-degree-of-freedom differential leg mechanism."
+  - "Developed an optimization framework to balance attitude-control authority."
+media: /images/500x300.png
+media_alt: "Placeholder for the Flying Bipedal Robot project media"
 collection: portfolio
 ---
 

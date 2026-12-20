@@ -1,0 +1,78 @@
+/* ========================================================================== 
+   PROJECT CARDS
+   ========================================================================== */
+
+.project-card {
+  padding: 1.25rem 0 2rem;
+  border-bottom: 1px solid var(--global-border-color);
+}
+
+.project-card:first-child {
+  padding-top: 0;
+}
+
+.project-card__title {
+  margin: 0 0 1rem;
+  font-family: $sans-serif-narrow;
+  font-size: $type-size-3;
+
+  a {
+    text-decoration: none;
+
+    &:hover,
+    &:focus {
+      text-decoration: underline;
+    }
+  }
+}
+
+.project-card__layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.25rem;
+  align-items: start;
+
+  @include breakpoint($medium) {
+    grid-template-columns: minmax(0, 1.05fr) minmax(16rem, 0.95fr);
+    gap: 2rem;
+  }
+}
+
+.project-card__description {
+  margin: 0 0 0.85rem;
+  font-size: $type-size-6;
+
+  p {
+    margin: 0;
+  }
+}
+
+.project-card__contributions-title {
+  margin: 0 0 0.35rem;
+  font-size: $type-size-6;
+}
+
+.project-card__contributions {
+  margin: 0;
+  padding-left: 1.2rem;
+  font-size: $type-size-6;
+
+  li {
+    margin-bottom: 0.35rem;
+  }
+}
+
+.project-card__media {
+  overflow: hidden;
+  border-radius: $border-radius;
+  background: var(--global-border-color);
+  aspect-ratio: 5 / 3;
+
+  img,
+  video {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+}

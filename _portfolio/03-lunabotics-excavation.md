@@ -1,6 +1,13 @@
 ---
 title: "Lunabotics Excavation System"
 excerpt: "Mechanical design leadership and rapid parametric iteration for a lunar excavation robot."
+description: "Mechanical design leadership and rapid parametric iteration for a lunar excavation robot."
+contributions:
+  - "Lead 22 students through excavation-system design, fabrication, and testing."
+  - "Developed a fully parametric excavation-drum generator in Onshape."
+  - "Reduced drum design iteration time by 94%."
+media: /images/500x300.png
+media_alt: "Placeholder for the Lunabotics Excavation System project media"
 collection: portfolio
 ---
 

@@ -1,0 +1,39 @@
+{% include base_path %}
+
+<article class="project-card" itemscope itemtype="https://schema.org/CreativeWork">
+  <h2 class="project-card__title" itemprop="headline">
+    <a href="{{ post.url | relative_url }}" rel="permalink">{{ post.title }}</a>
+  </h2>
+
+  <div class="project-card__layout">
+    <div class="project-card__content">
+      {% if post.description %}
+        <p class="project-card__description" itemprop="description">{{ post.description }}</p>
+      {% elsif post.excerpt %}
+        <div class="project-card__description" itemprop="description">{{ post.excerpt | markdownify }}</div>
+      {% endif %}
+
+      {% if post.contributions %}
+        <h3 class="project-card__contributions-title">Key contributions</h3>
+        <ul class="project-card__contributions">
+          {% for contribution in post.contributions %}
+            <li>{{ contribution }}</li>
+          {% endfor %}
+        </ul>
+      {% endif %}
+    </div>
+
+    {% if post.media %}
+      <div class="project-card__media">
+        {% if post.media_type == "video" %}
+          <video controls preload="metadata" playsinline aria-label="{{ post.media_alt | default: post.title }}">
+            <source src="{{ post.media | relative_url }}"{% if post.media_mime %} type="{{ post.media_mime }}"{% endif %}>
+            Your browser does not support embedded video.
+          </video>
+        {% else %}
+          <img src="{{ post.media | relative_url }}" alt="{{ post.media_alt | default: post.title }}" loading="lazy">
+        {% endif %}
+      </div>
+    {% endif %}
+  </div>
+</article>

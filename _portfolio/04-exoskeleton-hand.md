@@ -1,6 +1,13 @@
 ---
 title: "Exoskeleton Hand"
 excerpt: "A capstone exoskeleton hand designed from kinematic analysis of human finger joints."
+description: "A capstone exoskeleton hand designed from kinematic analysis of human finger joints."
+contributions:
+  - "Analyzed human finger-joint kinematics."
+  - "Designed and developed the exoskeleton hand for a senior capstone."
+  - "Earned the highest project score among six teams."
+media: /images/500x300.png
+media_alt: "Placeholder for the Exoskeleton Hand project media"
 collection: portfolio
 ---
 
