@@ -36,3 +36,8 @@
     "layout/archive",
     "layout/sidebar"
 ;
+.page__footer {
+  position: static !important;
+  margin-top: 2em;
+  padding-bottom: 1em;
+}
