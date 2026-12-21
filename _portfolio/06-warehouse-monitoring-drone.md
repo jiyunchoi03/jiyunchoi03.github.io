@@ -12,4 +12,14 @@ media_alt: "Placeholder for the Warehouse Monitoring Drone project media"
 collection: portfolio
 ---
 
-I developed the concept for a warehouse-monitoring drone system and designed a hot-swappable battery station to support continuous operation. The project received **₩1,500,000** in seed funding.
+## Project overview
+
+This project explored a continuously operating drone system for warehouse monitoring.
+
+## Role and contributions
+
+I developed the system concept and designed a hot-swappable battery station to support continuous operation.
+
+## Result
+
+The project received seed funding for development.

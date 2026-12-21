@@ -10,4 +10,14 @@ media_alt: "Placeholder for the Basketball Shooter Robot project media"
 collection: portfolio
 ---
 
-Project details coming soon.
+## Project overview
+
+<!-- Add the project overview here. -->
+
+## Role and contributions
+
+<!-- Add your role and contribution bullets here. -->
+
+## Result
+
+<!-- Add project results here. -->

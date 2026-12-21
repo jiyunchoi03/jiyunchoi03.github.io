@@ -10,4 +10,14 @@ media_alt: "Placeholder for the 3D Print Recycling Filament Extruder project med
 collection: portfolio
 ---
 
-Project details coming soon.
+## Project overview
+
+<!-- Add the project overview here. -->
+
+## Role and contributions
+
+<!-- Add your role and contribution bullets here. -->
+
+## Result
+
+<!-- Add project results here. -->

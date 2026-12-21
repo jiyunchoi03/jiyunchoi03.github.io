@@ -12,4 +12,14 @@ media_alt: "Placeholder for the Exoskeleton Hand project media"
 collection: portfolio
 ---
 
-For my senior capstone at Sungkyunkwan University, I designed and developed an exoskeleton hand based on a kinematic analysis of finger joints. The project earned the highest score among six teams.
+## Project overview
+
+This senior capstone project at Sungkyunkwan University focused on developing an exoskeleton hand based on the kinematics of human finger joints.
+
+## Role and contributions
+
+I analyzed finger-joint kinematics and designed and developed the exoskeleton hand.
+
+## Result
+
+The project earned the highest score among six teams.

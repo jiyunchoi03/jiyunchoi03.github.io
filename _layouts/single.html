@@ -17,7 +17,7 @@ layout: default
 <div id="main" role="main">
   {% include sidebar.html %}
 
-  <article class="page" itemscope itemtype="http://schema.org/CreativeWork">
+  <article class="page{% if page.collection == 'portfolio' %} page--portfolio{% endif %}" itemscope itemtype="http://schema.org/CreativeWork">
     {% if page.title %}<meta itemprop="headline" content="{{ page.title | markdownify | strip_html | strip_newlines | escape_once }}">{% endif %}
     {% if page.excerpt %}<meta itemprop="description" content="{{ page.excerpt | markdownify | strip_html | strip_newlines | escape_once }}">{% endif %}
     {% if page.date %}<meta itemprop="datePublished" content="{{ page.date | date_to_xmlschema }}">{% endif %}
@@ -30,37 +30,52 @@ layout: default
           {% if page.read_time %}
             <p class="page__meta"><i class="fa fa-clock" aria-hidden="true"></i> {% include read-time.html %}</p>
           {% endif %}
-        {% if page.modified %}
-          <p class="page__date"><strong><i class="fa fa-fw fa-calendar" aria-hidden="true"></i> {{ site.data.ui-text[site.locale].date_label | default: "Published:" }}</strong> <time datetime="{{ page.modified | date: "%Y-%m-%d" }}">{{ page.modified | date: "%B %d, %Y" }}</time></p>
-        {% endif %}
-        
-        {% if page.collection == 'teaching' %}
-          <p> {{ page.type }}, <i>{{ page.venue }}</i>, {{ page.date | default: "1900-01-01" | date: "%Y" }} </p>
-        {% elsif page.venue and page.date %}
-          <p>Published in <i>{{ page.venue }}</i>, {{ page.date | default: "1900-01-01" | date: "%Y" }} </p>
-        {% elsif page.date %}
-          <p class="page__date"><strong><i class="fa fa-fw fa-calendar" aria-hidden="true"></i> {{ site.data.ui-text[site.locale].date_label | default: "Published:" }}</strong> <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | default: "1900-01-01" | date: "%B %d, %Y" }}</time></p>
-        {% endif %}    
+        {% unless page.collection == 'portfolio' %}
+          {% if page.modified %}
+            <p class="page__date"><strong><i class="fa fa-fw fa-calendar" aria-hidden="true"></i> {{ site.data.ui-text[site.locale].date_label | default: "Published:" }}</strong> <time datetime="{{ page.modified | date: "%Y-%m-%d" }}">{{ page.modified | date: "%B %d, %Y" }}</time></p>
+          {% endif %}
+
+          {% if page.collection == 'teaching' %}
+            <p> {{ page.type }}, <i>{{ page.venue }}</i>, {{ page.date | default: "1900-01-01" | date: "%Y" }} </p>
+          {% elsif page.venue and page.date %}
+            <p>Published in <i>{{ page.venue }}</i>, {{ page.date | default: "1900-01-01" | date: "%Y" }} </p>
+          {% elsif page.date %}
+            <p class="page__date"><strong><i class="fa fa-fw fa-calendar" aria-hidden="true"></i> {{ site.data.ui-text[site.locale].date_label | default: "Published:" }}</strong> <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | default: "1900-01-01" | date: "%B %d, %Y" }}</time></p>
+          {% endif %}
+        {% endunless %}
         </header>
       {% endunless %}
 
       <section class="page__content" itemprop="text">
-        {% if page.detail_media %}
+        {% if page.collection == 'portfolio' %}
           <div class="project-detail">
             <div class="project-detail__media" aria-label="Project media">
-              {% for media_item in page.detail_media %}
+              {% if page.detail_media %}
+                {% for media_item in page.detail_media %}
+                  <figure>
+                    {% if media_item.type == "video" %}
+                      <video controls preload="metadata" playsinline aria-label="{{ media_item.alt | default: page.title }}">
+                        <source src="{{ media_item.src | relative_url }}"{% if media_item.mime %} type="{{ media_item.mime }}"{% endif %}>
+                        Your browser does not support embedded video.
+                      </video>
+                    {% else %}
+                      <img src="{{ media_item.src | relative_url }}" alt="{{ media_item.alt | default: page.title }}" loading="lazy">
+                    {% endif %}
+                    {% if media_item.caption %}<figcaption>{{ media_item.caption }}</figcaption>{% endif %}
+                  </figure>
+                {% endfor %}
+              {% elsif page.media %}
                 <figure>
-                  {% if media_item.type == "video" %}
-                    <video controls preload="metadata" playsinline aria-label="{{ media_item.alt | default: page.title }}">
-                      <source src="{{ media_item.src | relative_url }}"{% if media_item.mime %} type="{{ media_item.mime }}"{% endif %}>
+                  {% if page.media_type == "video" %}
+                    <video controls preload="metadata" playsinline aria-label="{{ page.media_alt | default: page.title }}">
+                      <source src="{{ page.media | relative_url }}"{% if page.media_mime %} type="{{ page.media_mime }}"{% endif %}>
                       Your browser does not support embedded video.
                     </video>
                   {% else %}
-                    <img src="{{ media_item.src | relative_url }}" alt="{{ media_item.alt | default: page.title }}" loading="lazy">
+                    <img src="{{ page.media | relative_url }}" alt="{{ page.media_alt | default: page.title }}" loading="lazy">
                   {% endif %}
-                  {% if media_item.caption %}<figcaption>{{ media_item.caption }}</figcaption>{% endif %}
                 </figure>
-              {% endfor %}
+              {% endif %}
             </div>
             <div class="project-detail__content">
               {{ content }}

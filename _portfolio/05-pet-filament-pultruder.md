@@ -12,4 +12,14 @@ media_alt: "Placeholder for the PET Filament Pultruder project media"
 collection: portfolio
 ---
 
-I developed a filament pultruder that turns discarded PET bottles into usable 3D-printing filament. The project received **₩500,000** in funding, won the **Grand Prize** in Sungkyunkwan University’s Co-Deep Learning Research Program, and was selected for the university’s annual exhibition.
+## Project overview
+
+This project developed a filament pultruder that converts discarded PET bottles into usable 3D-printing filament.
+
+## Role and contributions
+
+I designed and developed the recycling and filament-production system.
+
+## Result
+
+The project received development funding, won the **Grand Prize** in Sungkyunkwan University's Co-Deep Learning Research Program, and was selected for the university's annual exhibition.

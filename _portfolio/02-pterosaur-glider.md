@@ -12,6 +12,14 @@ media_alt: "Placeholder for the Pterosaur-Inspired Walking Glider project media"
 collection: portfolio
 ---
 
-At Carnegie Mellon University’s Robomechanics Lab, I am developing a landing system for a pterosaur-inspired glider. Based on a review of pterosaur landing behavior, I formulated a MATLAB trajectory optimization that minimizes kinetic energy at touchdown.
+## Project overview
 
-I also designed a one-degree-of-freedom leg mechanism with a rolling-contact-joint knee. The knee bends passively on impact to cushion touchdown while keeping the actuation system compact.
+At Carnegie Mellon University's Robomechanics Lab, I am developing a landing system for a pterosaur-inspired glider.
+
+## Role and contributions
+
+Based on a review of pterosaur landing behavior, I formulated a MATLAB trajectory optimization that minimizes kinetic energy at touchdown. I also designed a one-degree-of-freedom leg mechanism with a rolling-contact-joint knee. The knee bends passively on impact to cushion touchdown while keeping the actuation system compact.
+
+## Result
+
+<!-- Add project results here. -->
