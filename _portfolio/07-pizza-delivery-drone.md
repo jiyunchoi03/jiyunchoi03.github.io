@@ -7,7 +7,7 @@ contributions:
   - "Designed and fabricated a quadcopter with an automated pizza-carrying and delivery mechanism."
   - "Designed and implemented the complete electrical system, including power distribution, sensing, computing, and component integration."
 media: /images/pizza_delivery_drone_calm.png
-media_alt: "Pizza delivery drone carrying a pizza box in its delivery mechanism"
+media_alt: "Pizza delivery drone"
 detail_media:
   - src: /images/pizza_delivery_drone_calm.png
     alt: "Pizza delivery drone carrying a pizza box in its delivery mechanism"
@@ -20,15 +20,15 @@ collection: portfolio
 
 ## Project overview
 
-This project was developed for the Korean Robotic Aircraft Competition. The objective was to build an autonomous drone capable of carrying a pizza and delivering it to a third-floor balcony of a three-story building.
+This project was developed for the Korean Robotic Aircraft Competition. The objective was to build an autonomous drone capable of carrying a pizza and delivering it to a third-floor balcony of a three-story building. A LiDAR sensor mounted on the arm detected the target floor; the mechanism then extended vertically, and a servo actuated the latch to release the pizza.
 
 ## Role and contributions
 
-I was a member of the four-person hardware subteam within a 15-student undergraduate team. Our subteam designed and built the quadcopter and its automated pizza-delivery mechanism. My work included:
+I was a member of the four-person hardware subteam. Our subteam designed and built the quadcopter and its automated pizza-delivery mechanism. My work included:
 
-- Selecting and sizing the propulsion, structural, power, navigation, and communication components—including the motors, frame, telemetry radio, GPS, and battery—to satisfy the competition rules and performance requirements.
+- Selecting and sizing the propulsion, structural, power, navigation, and communication components to satisfy the competition rules and performance requirements.
 - Designing and fabricating mounts for the sensing and computing hardware, and CNC-machining the frame to accommodate the delivery mechanism.
-- Designing and fabricating the delivery mechanism. A LiDAR sensor mounted on the arm detected the target floor; the mechanism then extended vertically, and a servo actuated the latch to release the pizza.
+- Designing and fabricating the delivery mechanism.
 - Designing and integrating the drone's electrical architecture. We powered the computing and sensing hardware separately from the propulsion system so motor-current transients would not interfere with sensing or computation.
 
 ## Result
