@@ -45,7 +45,30 @@ layout: default
       {% endunless %}
 
       <section class="page__content" itemprop="text">
-        {{ content }}
+        {% if page.detail_media %}
+          <div class="project-detail">
+            <div class="project-detail__media" aria-label="Project media">
+              {% for media_item in page.detail_media %}
+                <figure>
+                  {% if media_item.type == "video" %}
+                    <video controls preload="metadata" playsinline aria-label="{{ media_item.alt | default: page.title }}">
+                      <source src="{{ media_item.src | relative_url }}"{% if media_item.mime %} type="{{ media_item.mime }}"{% endif %}>
+                      Your browser does not support embedded video.
+                    </video>
+                  {% else %}
+                    <img src="{{ media_item.src | relative_url }}" alt="{{ media_item.alt | default: page.title }}" loading="lazy">
+                  {% endif %}
+                  {% if media_item.caption %}<figcaption>{{ media_item.caption }}</figcaption>{% endif %}
+                </figure>
+              {% endfor %}
+            </div>
+            <div class="project-detail__content">
+              {{ content }}
+            </div>
+          </div>
+        {% else %}
+          {{ content }}
+        {% endif %}
 
         {% include /components/citations.html
             citation=page.citation
