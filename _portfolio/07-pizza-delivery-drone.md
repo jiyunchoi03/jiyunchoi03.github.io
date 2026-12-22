@@ -20,7 +20,7 @@ collection: portfolio
 
 ## Project overview
 
-This project was developed for the Korean Robotic Aircraft Competition. The objective was to build an autonomous drone capable of carrying a pizza and delivering it to a third-floor balcony of a three-story building. A LiDAR sensor mounted on the arm detected the target floor; the mechanism then extended vertically, and a servo actuated the latch to release the pizza.
+This project was developed for the Korean Robotic Aircraft Competition. The objective was to build an autonomous drone capable of carrying a pizza and delivering it to a third-floor balcony of a three-story building. A LiDAR sensor mounted on the arm detected the target floor; the cable-driven mechanism then extended vertically, and a servo actuated the latch to release the pizza.
 
 ## Role and contributions
 
@@ -28,7 +28,6 @@ I was a member of the four-person hardware subteam. Our subteam designed and bui
 
 - Selecting and sizing the propulsion, structural, power, navigation, and communication components to satisfy the competition rules and performance requirements.
 - Designing and fabricating mounts for the sensing and computing hardware, and CNC-machining the frame to accommodate the delivery mechanism.
-- Designing and fabricating the delivery mechanism.
 - Designing and integrating the drone's electrical architecture. We powered the computing and sensing hardware separately from the propulsion system so motor-current transients would not interfere with sensing or computation.
 
 ## Result
