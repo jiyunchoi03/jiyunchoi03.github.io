@@ -13,12 +13,11 @@ collection: portfolio
 
 ## Project overview
 
-This project explored a continuously operating drone system for warehouse monitoring.
+This project explored a continuously operating warehouse drone system designed to track inventory quantities and locations.
 
 ## Role and contributions
-
-I developed the system concept and designed a hot-swappable battery station to support continuous operation.
+As a member of a four-person undergraduate team, I designed a hot-swappable battery station to enable continuous drone operation. The design was informed by a review of existing battery-swapping systems for aerial robots.
 
 ## Result
 
-The project received "₩1,500,000" in seed funding for development.
+The project received **₩1,500,000** in seed funding for development.
