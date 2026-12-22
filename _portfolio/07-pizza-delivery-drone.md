@@ -15,6 +15,9 @@ detail_media:
   - src: /images/pizza_delivery_drone.png
     alt: "Pizza delivery drone testing its vertically extended delivery mechanism outdoors"
     caption: "Outdoor test of the vertically extending delivery mechanism"
+  - src: /images/electrical_architecture.png
+    alt: "Electrical architecture of the pizza delivery drone"
+    caption: "Electrical architecture of the pizza delivery drone"
 collection: portfolio
 ---
 
