@@ -14,22 +14,31 @@ detail_media:
     caption: "Completed filament-extrusion system"
   - src: /images/filament_extruder_section_view.png
     alt: "Section view showing shredded plastic moving from the hopper through the heated screw extrusion barrel"
-    caption: "Section view of the hopper, screw, heated barrel, and cooling stage"
+    caption: "Section view of the hopper, screw, barrel, and cooling stage"
+  - src: /images/filament_extruder_screw.gif
+    alt: "Video showing the screw rotating"
+    caption: "Screw in action without the outer barrel"
+  - src: /images/filament_extruder_screw.gif
+    alt: "Video showing the screw rotating"
+    caption: "Screw in action without the outer barrel"
+  - src: /images/heater_adapter.png
+    alt: "The aluminum adapter that sits between the heater band and the barrel to transfer heat"
+    caption: "The CNC-milled aluminum adapter that sits between the heater band and the barrel to transfer heat"
 collection: portfolio
 ---
 
 ## Project overview
 
-This project was developed to address the accumulation of 3D-printing waste in my undergraduate makerspace. The system converts ground-up print waste into reusable filament by feeding the material through a hopper into a heated extrusion barrel. A DC wiper motor rotates a screw inside the barrel, melting and forcing the plastic through a nozzle. Computer fans cool the extruded filament before it passes through a diameter sensor. The measured diameter is then used as feedback to regulate the winding-motor speed and maintain a consistent filament diameter.
+I started this project to address the growing amount of 3D-printing waste in the makerspace at my undergraduate university. I wanted to build a filament extruder that could take ground-up print waste, melt it, and turn it back into usable filament.
+
+The ground-up plastic is fed through a hopper into a heated barrel. A DC wiper motor rotates a screw inside the barrel, moving the plastic through the heating zone and pushing the molten material out through a nozzle. Computer fans then cool the extruded filament before it passes through a diameter sensor. The diameter measurement is used as feedback to adjust the winding-motor speed and keep the filament thickness consistent.
 
 ## Role and contributions
 
 I led a three-person undergraduate team. My work included:
 
 - Researching, selecting, and integrating the mechanical and electrical components required to build the filament-extrusion system.
-- Solving a heater-to-barrel diameter mismatch by CNC-machining an aluminum adapter that transferred heat from the smallest commercially available band heater to the extrusion barrel.
-- Adapting and implementing Thomas Sander's open-source filament-diameter sensor. The filament's diameter changes the distance between a magnet and a Hall-effect sensor; I calibrated the sensor readings to filament diameter and used them as feedback for the winding motor. When the filament was too thin, the controller slowed the winding motor to increase its diameter; when it was too thick, the controller increased the winding speed.
-
-## Result
+- Solving a mismatch between the band heater and the extrusion barrel. The smallest band heater I could purchase was still too large, so I CNC-milled an aluminum adapter to fit between the heater and barrel and transfer the heat.
+- Adapting and implementing Thomas Sander’s open-source filament-diameter sensor. The filament changes the distance between a magnet and a Hall-effect sensor as it passes through. I calibrated the sensor readings to measure filament diameter and used them as feedback for the winding motor. If the filament was too thin, the motor slowed down to increase its diameter; if it was too thick, the motor sped up.
 
 <!-- Add project results here. -->
