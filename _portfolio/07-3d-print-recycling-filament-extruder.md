@@ -18,9 +18,6 @@ detail_media:
   - src: /images/filament_extruder_screw.gif
     alt: "Video showing the screw rotating"
     caption: "Screw in action without the outer barrel"
-  - src: /images/filament_extruder_screw.gif
-    alt: "Video showing the screw rotating"
-    caption: "Screw in action without the outer barrel"
   - src: /images/heater_adapter.png
     alt: "The aluminum adapter that sits between the heater band and the barrel to transfer heat"
     caption: "The CNC-milled aluminum adapter that sits between the heater band and the barrel to transfer heat"
