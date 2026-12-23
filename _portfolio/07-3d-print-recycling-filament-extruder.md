@@ -1,13 +1,13 @@
 ---
 title: "3D Print Recycling Filament Extruder"
 order: 7
-excerpt: "A filament extruder for recycling 3D-printing waste back into 3D-printing filament."
+excerpt: "A filament extruder that converts 3D-printied waste into 3D-printing filament."
 description: "A filament extruder for recycling 3D-printing waste back into 3D-printing filament."
 contributions:
   - "Specified the required mechanical and electrical components and built the filament-extrusion system."
-  - "Adapted Thomas Sander's open-source filament-diameter sensor and integrated it into a closed-loop system for consistent filament diameter."
+  - "Adapted open-source filament-diameter sensor and integrated it into a closed-loop system for consistent filament diameter."
 media: /images/filament_extruder.gif
-media_alt: "Recycled filament winding onto the extruder's take-up spool"
+media_alt: "Recycled filament winding onto the motorized spool"
 detail_media:
   - src: /images/filament_extruder.png
     alt: "Assembled filament extruder with its drive motor, hopper, heated barrel, cooling fan, electronics, diameter sensor, and winding spool"
