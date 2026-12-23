@@ -15,7 +15,7 @@ detail_media:
   - src: /images/filament_extruder_section_view.png
     alt: "Section view showing shredded plastic moving from the hopper through the heated screw extrusion barrel"
     caption: "Section view of the hopper, screw, barrel, and cooling stage"
-  - src: /images/filament_extruder_screw.gif
+  - src: /images/filament_screw.gif
     alt: "Video showing the screw rotating"
     caption: "Screw in action without the outer barrel"
   - src: /images/heater_adapter.png
