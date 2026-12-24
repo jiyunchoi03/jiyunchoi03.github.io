@@ -21,6 +21,9 @@ detail_media:
   - src: /images/heater_adapter.png
     alt: "The aluminum adapter that sits between the heater band and the barrel to transfer heat"
     caption: "The CNC-milled aluminum adapter that sits between the heater band and the barrel to transfer heat"
+ - src: /images/filament_diameter_sensor.png
+    alt: "The filament diameter sensor that is used to maintain consistency of filament diameter"
+    caption: "Filament diameter sensor with thick filament (left) and thin filament (right), and a modified version with grooved bearing casings added to keep the filament from slipping out."
 collection: portfolio
 ---
 
