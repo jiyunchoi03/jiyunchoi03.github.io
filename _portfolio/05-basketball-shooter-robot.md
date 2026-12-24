@@ -34,10 +34,10 @@ I developed this project for the design lab of my Vibrations and Dynamic Systems
 <!-- Add your role and contribution bullets here. -->
 I led a six-person team and designed and developed the ball shooter. My work included:
 
-- Launch mechanism: Each of the four shooting positions required its own launch energy and angle. A motor-driven partial pinion pulled back the rack-mounted shooter, extending a spring, then released it to launch the ball. Two motors provided two energy levels, one with a 3-tooth pinion and the other with a 4-tooth pinion. To reduce launch time, I gave the 3-tooth pinion two sets of teeth spaced 180° apart, producing two launches per motor revolution.
-- Angle control: A linear actuator, pin-jointed at both the base and the end effector, set the shooter's angle by extending or retracting.
-- Friction reduction: To minimize energy lost to friction, I designed the shooter to slide along the main frame on four pulley bearings.
-- Control and electronics: Because Bluetooth can be unreliable with many connections in the same room, I used an IR remote and receiver to control the servo motors. I mapped remote buttons to run each motor forward or backward and to increase or decrease its speed.
+- **Launch mechanism:** Each of the four shooting positions required its own launch energy and angle. A motor-driven partial pinion pulled back the rack-mounted shooter, extending a spring, then released it to launch the ball. Two motors provided two energy levels, one with a 3-tooth pinion and the other with a 4-tooth pinion. To reduce launch time, I gave the 3-tooth pinion two sets of teeth spaced 180° apart, producing two launches per motor revolution.
+- **Angle control:** A linear actuator, pin-jointed at both the base and the end effector, set the shooter's angle by extending or retracting.
+- **Friction reduction:** To minimize energy lost to friction, I designed the shooter to slide along the main frame on four pulley bearings.
+- **Control and electronics:** Because Bluetooth can be unreliable with many connections in the same room, I used an IR remote and receiver to control the servo motors. I mapped remote buttons to run each motor forward or backward and to increase or decrease its speed.
 
 ## Result
 <!-- Add project results here. -->
