@@ -9,6 +9,8 @@ media: /images/shooter.png
 media_alt: "Ball shooter"
 detail_media:
   - src: /images/ball_shooter.mp4
+    type: video
+    mime: video/mp4
     alt: "Video of the ball shooter launching balls into the hoop during the final demo"
     caption: "Final demonstration of the ball shooter"
   - src: /images/500x300.png
