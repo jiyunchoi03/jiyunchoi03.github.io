@@ -12,12 +12,12 @@ detail_media:
     alt: "Video of the ball shooter launching balls into the hoop during the final demo"
     caption: "Final demonstration of the ball shooter"
   - src: /images/500x300.png
-    alt: "CAD model of the ball shooter with labeled component"
+    alt: "CAD model of the ball shooter with labeled components"
     caption: "Labeled CAD model of the ball shooter"
   - src: /images/shooter_bottom_view.png
     alt: "Underside of the ball shooter with four pulley bearings"
     caption: "Bottom view showing the four pulley bearings"
-  collection: portfolio
+collection: portfolio
 ---
 
 ## Project overview
