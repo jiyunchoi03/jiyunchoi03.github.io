@@ -13,7 +13,7 @@ detail_media:
     mime: video/mp4
     alt: "Video of the ball shooter launching balls into the hoop during the final demo"
     caption: "Final demonstration of the ball shooter"
-  - src: /images/500x300.png
+  - src: /images/ball_shooter_labeled.png
     alt: "CAD model of the ball shooter with labeled components"
     caption: "Labeled CAD model of the ball shooter"
   - src: /images/shooter_bottom_view.png
